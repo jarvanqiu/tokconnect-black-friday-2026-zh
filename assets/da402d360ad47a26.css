@@ -1,0 +1,101 @@
+/* TikTok Black Friday 2026 tracker. Concept: an airport departures board counting down to Black Friday.
+   Ink board panels with split-flap digits, gate-style section codes (A1, B2...), amber status light. */
+.bespoke-tiktok-shop-black-friday-2026{--bf-ink:#18191b;--bf-panel:#232427;--bf-amber:#f3b23a;--bf-flap:#2c2d31;--bf-text:#f4efe9;--bf-mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+.bespoke-tiktok-shop-black-friday-2026 .bf-label{margin:0 0 8px;font-family:var(--bf-mono);font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ls-muted)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-label--light{color:var(--bf-amber)}
+
+/* hero board */
+.bespoke-tiktok-shop-black-friday-2026 .bf-hero{background:var(--bf-ink);color:var(--bf-text);padding:44px 0 56px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:44px;align-items:start}
+main.bespoke.bespoke-tiktok-shop-black-friday-2026 .bf-hero h1{color:#fff;font-size:clamp(34px,4.4vw,58px)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-lead{font-size:clamp(18px,1.5vw,21px);line-height:1.6;color:#e4ded6;max-width:660px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-lead strong{color:#fff}
+.bespoke-tiktok-shop-black-friday-2026 .bf-btn{background:var(--bf-amber);color:var(--bf-ink);border-color:var(--bf-amber)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-btn:hover{background:#fff;color:var(--bf-ink)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-link{color:#fff;font-weight:700;align-self:center}
+.bespoke-tiktok-shop-black-friday-2026 .bf-link:hover{color:var(--bf-amber)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-stamp{margin:22px 0 0;font-family:var(--bf-mono);font-size:13px;line-height:1.5;color:#cfc8bf}
+.bespoke-tiktok-shop-black-friday-2026 .bf-stamp strong{color:var(--bf-amber)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--bf-amber);margin-right:8px;box-shadow:0 0 0 4px rgba(243,178,58,.2)}
+@media (prefers-reduced-motion:no-preference){.bespoke-tiktok-shop-black-friday-2026 .bf-dot{animation:bfpulse 2.4s ease-in-out infinite}}
+@keyframes bfpulse{50%{box-shadow:0 0 0 7px rgba(243,178,58,.05)}}
+
+.bespoke-tiktok-shop-black-friday-2026 .bf-clock{position:relative;background:var(--bf-panel);border:1px solid #3a3b40;border-radius:20px;padding:22px 22px 18px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-clock-top{margin:0 0 10px;font-family:var(--bf-mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bdb6ad}
+.bespoke-tiktok-shop-black-friday-2026 .bf-flap{display:flex}
+.bespoke-tiktok-shop-black-friday-2026 .bf-count-num{position:relative;display:inline-block;font-family:var(--bf-mono);font-weight:800;font-size:clamp(68px,8vw,104px);line-height:1;color:#fff;background:var(--bf-flap);border-radius:12px;padding:14px 22px;letter-spacing:.06em;overflow:hidden}
+.bespoke-tiktok-shop-black-friday-2026 .bf-count-num::after{content:'';position:absolute;left:0;right:0;top:50%;height:2px;background:var(--bf-ink)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dates{list-style:none;margin:18px 0 0;padding:0;font-family:var(--bf-mono);font-size:13px;color:#d9d3ca}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dates li{display:grid;grid-template-columns:70px 1fr;gap:10px;padding:8px 0;border-top:1px solid #3a3b40}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dates span{color:var(--bf-amber);font-weight:700}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dates .is-big{color:#fff;font-weight:700}
+.bespoke-tiktok-shop-black-friday-2026 .bf-tag{position:absolute;right:-14px;top:-26px;width:120px;transform:rotate(12deg)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-tag *{fill:none;stroke:var(--bf-ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.bespoke-tiktok-shop-black-friday-2026 .bf-tag path:first-child{fill:var(--bf-amber)}
+
+/* key numbers strip */
+.bespoke-tiktok-shop-black-friday-2026 .bf-strip{padding:40px 0 20px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-narrow{max-width:940px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-how{padding:24px 0 48px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-how h2,.bespoke-tiktok-shop-black-friday-2026 .bf-plain h2{font-size:clamp(26px,2.8vw,36px)}
+
+/* boards */
+.bespoke-tiktok-shop-black-friday-2026 .bf-board{padding:56px 0;background:var(--ls-paper);border-top:1px solid var(--ls-line)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-board--alt{background:var(--ls-cream)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-bhead{display:flex;gap:18px;align-items:center;margin-bottom:12px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-bhead h2{margin:0;font-size:clamp(26px,2.8vw,38px)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-gate{flex:none;display:grid;place-items:center;width:64px;height:64px;border-radius:14px;background:var(--bf-ink);color:var(--bf-amber);font-family:var(--bf-mono);font-weight:800;font-size:22px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-intro{max-width:760px;color:var(--ls-text)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-board h3{margin-top:26px}
+
+/* the board tables: dark departure-board rows */
+.bespoke-tiktok-shop-black-friday-2026 .table-wrap{margin:18px 0 6px;overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:16px;background:var(--bf-ink)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table{width:100%;border-collapse:collapse;font-size:15px;color:var(--bf-text);font-variant-numeric:tabular-nums;background:var(--bf-ink)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table th{font-family:var(--bf-mono);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bf-amber);text-align:left;padding:14px 12px;border-bottom:1px solid #3a3b40;white-space:nowrap}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table td{padding:12px;border-bottom:1px solid #2f3034;vertical-align:top}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table tr:last-child td{border-bottom:0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table .num{text-align:right;white-space:nowrap;font-family:var(--bf-mono);font-size:14px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-table code{background:transparent;border:0;color:inherit}
+.bespoke-tiktok-shop-black-friday-2026 .bf-up{color:#9fd59a}
+.bespoke-tiktok-shop-black-friday-2026 .bf-down{color:#f3a08a}
+.bespoke-tiktok-shop-black-friday-2026 .bf-gift{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--bf-amber);color:var(--bf-ink);font-family:var(--bf-mono);font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;vertical-align:2px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-cap,.bespoke-tiktok-shop-black-friday-2026 .bf-fig figcaption{font-size:13px;line-height:1.5;color:var(--ls-muted);margin:8px 0 18px;max-width:860px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-fig{margin:24px 0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-fig img{width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--ls-line);background:var(--ls-paper)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-dealsum{font-family:var(--bf-mono);font-size:14px;margin:6px 0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-wait{font-family:var(--bf-mono);font-size:14px;background:var(--bf-ink);color:var(--bf-text);border-radius:14px;padding:18px 20px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-wait a{color:var(--bf-amber)}
+
+/* plain sections */
+.bespoke-tiktok-shop-black-friday-2026 .bf-plain{padding:56px 0;border-top:1px solid var(--ls-line)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-plain--paper{background:var(--ls-paper)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-prompts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-ptool{margin:0 0 6px;font-family:var(--bf-mono);font-size:12px;font-weight:700;color:var(--ls-muted)}
+.bespoke-tiktok-shop-black-friday-2026 .bf-prompts .prompt-box{margin:0 0 6px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-method{padding-left:20px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-method li{margin:0 0 12px;font-size:16px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-obj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-obj>div{background:var(--ls-paper);border:1.5px solid var(--ls-ink);border-radius:16px;padding:16px 18px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-obj dt{font-weight:800;color:var(--ls-ink);margin-bottom:6px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-obj dd{margin:0;font-size:16px}
+
+@media (max-width:900px){
+  .bespoke-tiktok-shop-black-friday-2026 .bf-hero-grid{grid-template-columns:1fr;gap:32px}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-prompts,.bespoke-tiktok-shop-black-friday-2026 .bf-obj{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .bespoke-tiktok-shop-black-friday-2026 .ls-wrap{padding:0 16px}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-tag{width:84px;right:-4px;top:-22px}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-gate{width:48px;height:48px;font-size:17px}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-board,.bespoke-tiktok-shop-black-friday-2026 .bf-plain{padding:40px 0}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-table{font-size:14px}
+}
+.bespoke-tiktok-shop-black-friday-2026 .bf-pitem .prompt-box{margin:0}
+
+.bespoke-tiktok-shop-black-friday-2026 .bf-cta{margin:18px 0 0}
+.bespoke-tiktok-shop-black-friday-2026 .bf-cta .ls-btn,.bespoke-tiktok-shop-black-friday-2026 .bf-run .ls-btn{min-height:52px;font-size:16px}
+.bespoke-tiktok-shop-black-friday-2026 .bf-run{margin:12px 0 0}
+@media (max-width:700px){
+  .bespoke-tiktok-shop-black-friday-2026 .bf-table .bf-lo{display:none}
+  .bespoke-tiktok-shop-black-friday-2026 .bf-table th,.bespoke-tiktok-shop-black-friday-2026 .bf-table td{padding-left:8px;padding-right:8px}
+}
